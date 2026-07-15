@@ -90,8 +90,6 @@ void main(void)
         EINT;
         ERTM;
 
-    //EPWM_setCounterCompareValue(EPWM_S1_S2_BASE, EPWM_COUNTER_COMPARE_A , 2047);
-    //EPWM_setCounterCompareValue(EPWM_S3_S4_BASE, EPWM_COUNTER_COMPARE_A , 2047);
 
         while(1)
         {
